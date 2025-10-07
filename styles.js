@@ -21,7 +21,8 @@ export default StyleSheet.create({
     backgroundColor: '#edafb8', 
     paddingVertical: 12,
     paddingHorizontal: 25,
-    borderRadius: 8,
+    borderRadius: 8, 
+    alignItems: 'center',
   },
   buttonText: {
     color: '#f7e1d7',
