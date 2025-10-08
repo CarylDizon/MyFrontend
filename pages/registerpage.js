@@ -1,7 +1,6 @@
-import { View, Text, Button } from 'react-native';
+import { View, Text, Button, TextInput } from 'react-native';
 import StyleSheet from '../styles';
 import {useState} from 'react';
-import { TextInput } from 'react-native-web';
 
 export default function Registerpage({navigation}) {
 const[formData, setFormData] = useState({
