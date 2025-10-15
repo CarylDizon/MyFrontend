@@ -27,8 +27,10 @@ export default function Reviewpage({route, navigation}){
 
             <Button 
             title="Go back to edit"
+            color="#428842ff"
             onPress={() => navigation.goBack()}/>
             <Button 
+            color="#d68080ff"
             title="Submit"
             onPress={handleSubmit}/>
         </View>

@@ -8,6 +8,7 @@ export default function Homepage({navigation}) {
 
             <View style={StyleSheet.container}>
                 <Button
+                color="#428842ff"
                 title="Register"
                 style={StyleSheet.button}
                 onPress={() => navigation.navigate('Register')}/>
@@ -16,6 +17,7 @@ export default function Homepage({navigation}) {
 
             <View>
                 <Button
+                color="#d68080ff"
                 title="View User"
                 onPress={() => navigation.navigate('UserList')}/>
             </View>

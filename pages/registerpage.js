@@ -50,6 +50,7 @@ const handleChange=(field,value)=>{
             onChangeText={(text)=> handleChange("gender",text)}/>
 
             <Button
+            color="#428842ff"
             title="Review and Submit"
             onPress={()=> navigation.navigate("Review",{formData})}/>
         </View>

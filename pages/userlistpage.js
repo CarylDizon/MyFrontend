@@ -22,26 +22,25 @@ export default function UserListPage({navigation}) {
     }
 
     const handleDelete = (id) => {
-        // Alert.alert(
-        //     "Confirm Delete",
-        //     "Are you sure you want to delete?",
-        //     (
-        //         {text: "Cancel", style: "cancel"},
-        //         {
-        //             text: "Delete", 
-        //             style: "destructive", 
-        //             onPress: () => {
-        //                 axios.delete(`http://127.0.0.1:8000/registration/api/users/${id}/`)
-        //                 .then(() => {
-        //                     Alert.alert("Success", "User deleted successfully");
-        //             })
-        //             .catch((error) => {
-        //                 Alert.alert("Error", "Failed to delete user");
-        //             });
-        //         },}
-        //     )
-        // );
-            axios.delete(`http://127.0.0.1:8000/registration/api/users/${id}/`)
+        window.alert(
+            "Confirm Delete",
+            "Are you sure you want to delete?",
+            (
+                {text: "Cancel", style: "cancel"},
+                {
+                    text: "Delete", 
+                    style: "destructive", 
+                    onPress: () => {
+                        axios.delete(`http://127.0.0.1:8000/registration/api/users/${id}/`)
+                        .then(() => {
+                            window.alert("Success", "User deleted successfully");
+                    })
+                    .catch((error) => {
+                        window.alert("Error", "Failed to delete user");
+                    });
+                },}
+            )
+        );
     };
 
     return(
@@ -58,7 +57,7 @@ export default function UserListPage({navigation}) {
                     <Text style={StyleSheet.text}>Gender: {item.gender}</Text>
                     <View style ={StyleSheet.container}>
                         <Button 
-                        color="#69d189ff"
+                        color="#428842ff"
                         title="Edit" 
                         onPress={() => handleEdit(item)}/>
                         <Button 
